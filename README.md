@@ -1,36 +1,81 @@
-# Object Detection using YOLO
+Object Detection using YOLO
 
-## Project Overview
-This project uses the YOLO (You Only Look Once) model to detect objects in images.
+A Computer Vision project that uses the YOLO model to detect and classify objects in multiple images, calculate object counts, and save annotated detection results.
 
-## Technologies Used
-- Python
-- YOLO11
-- Ultralytics
-- OpenCV
+Project Features
 
-## Features
-- Detect objects in images.
-- Display detected object names.
-- Calculate confidence scores.
-- Draw bounding boxes around detected objects.
-- Save the output image.
+* Object Detection using YOLO.
+* Multiple Image Processing.
+* Confidence Score for each detected object.
+* Per-Image Object Counting.
+* Class-wise Object Statistics.
+* Overall Detection Statistics across all images.
+* Saving Annotated Images.
 
-## Project Structure
-- `input/` : Contains input images.
-- `outputs/` : Contains detection results.
-- `main.py` : Main Python script.
-- `requirements.txt` : Required Python libraries.
+Technologies Used
 
-## How to Run
+* Python
+* Ultralytics YOLO
+* OpenCV
+* OS Module
 
-1. Install the required libraries:
+Project Structure
 
-   `pip install -r requirements.txt`
+OBJECT-DETECTION-USING-YOLO/
+│
+├── input/
+│   ├── test.jpg
+│   ├── bus.jpg
+│   └── zidane.jpg
+│
+├── outputs/
+│   └── Annotated Detection Images
+│
+├── main.py
+├── requirements.txt
+├── README.md
+└── .gitignore
 
-2. Run the project:
+Installation
 
-   `python main.py`
+1. Clone the repository:
 
-## Output
-The project saves the detected image in the `outputs` folder.
+git clone https://github.com/doniaayman99/Object-Detection-using-YOLO.git
+
+2. Navigate to the project folder:
+
+cd Object-Detection-using-YOLO
+
+3. Install the required libraries:
+
+pip install -r requirements.txt
+
+Run the Project
+
+python main.py
+
+The model processes all supported images inside the input folder and saves the annotated results in the outputs folder.
+
+Detection Results
+
+The project displays:
+
+* Detected object names.
+* Confidence scores.
+* Total objects detected in each image.
+* Number of objects per class.
+* Overall detection statistics across all processed images.
+
+Future Improvements
+
+* Video Object Detection.
+* Adjustable Confidence Threshold.
+* Real-Time Object Detection.
+
+Author
+
+Donia Ayman
+
+Computer and Communication Engineering Student
+
+GitHub Profile
