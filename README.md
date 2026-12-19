@@ -79,3 +79,16 @@ Donia Ayman
 Computer and Communication Engineering Student
 
 GitHub Profile
+### Sample Detection Results
+
+**Bus Detection**
+
+![Bus Detection](screenshots/bus.jpg)
+
+**Test Image Detection**
+
+![Test Image Detection](screenshots/test.jpg)
+
+**Zidane Detection**
+
+![Zidane Detection](screenshots/zidane.jpg)
